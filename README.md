@@ -2,7 +2,7 @@
 
 Propuesta de rediseño web para **Hotel Tres Altares** — Sabaneta, Antioquia. Sitio estático (HTML + CSS + JS, sin build, sin npm).
 
-**Ver en vivo:** https://bayronlondonoc.github.io/hotel-tres-altares/
+**Ver en vivo:** https://tinto-y-codigo.github.io/hotel-tres-altares/
 
 Estado: fotos del hotel pendientes.
 
